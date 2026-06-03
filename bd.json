@@ -1,0 +1,54 @@
+[
+    {
+        "nome": "Guilherme",
+        "email": "A@A",
+        "celular": "99999-99999",
+        "cpf": "123.456.789-00",
+        "cep": "12345-678",
+        "rua": "Magalhães",
+        "numero": "22",
+        "bairro": "Uvaranas",
+        "cidade": "Ponta Grossa",
+        "uf": "Parana",
+        "senha": "ava"
+    },
+    {
+        "nome": "Paulo",
+        "email": "B@B",
+        "celular": "88888-88888",
+        "cpf": "123.456.789-11",
+        "cep": "12345-698",
+        "rua": "Miguel couto",
+        "numero": "23",
+        "bairro": "Cara-cara",
+        "cidade": "Ponta Grossa",
+        "uf": "Parana",
+        "senha": "putz"
+    },
+    {
+        "nome": "Carlos",
+        "email": "C@C",
+        "celular": "77777-77777",
+        "cpf": "123.456.789-22",
+        "cep": "12345-423",
+        "rua": "Londrina",
+        "numero": "24",
+        "bairro": "Orfãos",
+        "cidade": "Ponta Grossa",
+        "uf": "Parana",
+        "senha": "caramba"
+    },
+    {
+        "nome": "Patrick",
+        "email": "patrick@email.com",
+        "celular": "99999-9999",
+        "cpf": "111.222.333-44",
+        "cep": "12345-423",
+        "rua": "Londrina",
+        "numero": "24",
+        "bairro": "Orfãos",
+        "cidade": "Ponta Grossa",
+        "uf": "Parana",
+        "senha": "prof123"
+    }
+]
